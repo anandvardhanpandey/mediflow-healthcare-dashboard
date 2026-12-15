@@ -33,7 +33,12 @@ MediFlow is a conceptual healthcare operations platform exploring how hospital t
 ### 3. Patient Profile
 ![Patient Profile](<screenshots/Patient Profile.png>)
 
-`case-study/` — Add your case-study PDF here, if you have one.
+## Project Documentation
 
+📄 **[Read Full Case Study](case-study/case-study.md)**
+
+🎨 **[View Figma Design & Prototype](https://www.figma.com/design/kxhBuf1etaRcUejz6e64cm/MediFlow---Healthcare-SaaS?node-id=2-2&t=HeYIWCc02p31NxPB-1)**
+
+💻 **[View GitHub Repository](https://github.com/anandvardhanpandey/mediflow-healthcare-dashboard)**
 ## Note
 This is a conceptual design project using fictional sample data. It is not a deployed healthcare product, and no real hospital research or measured outcomes are claimed.
