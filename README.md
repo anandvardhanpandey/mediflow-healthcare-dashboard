@@ -25,13 +25,13 @@ MediFlow is a conceptual healthcare operations platform exploring how hospital t
 ## Project Screenshots
 
 ### 1. Dashboard
-![MediFlow Dashboard](screenshots/dashboard.png)
+![MediFlow Dashboard](screenshots/Dashboard.png)
 
 ### 2. Patient Directory
-![Patient Directory](screenshots/patient-directory.png)
+![Patient Directory](<screenshots/Patient Directory.png>)
 
 ### 3. Patient Profile
-![Patient Profile](screenshots/patient-profile.png)
+![Patient Profile](<screenshots/Patient Profile.png>)
 
 `case-study/` — Add your case-study PDF here, if you have one.
 
