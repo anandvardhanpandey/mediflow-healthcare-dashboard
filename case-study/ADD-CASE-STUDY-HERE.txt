@@ -1,1 +1,0 @@
-Place your MediFlow case-study PDF in this folder, if available.
