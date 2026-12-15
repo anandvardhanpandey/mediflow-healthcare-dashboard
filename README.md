@@ -19,7 +19,7 @@ MediFlow is a conceptual healthcare operations platform exploring how hospital t
 - Straightforward navigation for hospital staff
 
 ## Figma
-[Open the MediFlow design file](https://www.figma.com/design/kxhBuf1etaRcUejz6e64cm/MediFlow---Healthcare-SaaS?node-id=2-2&t=iAbKYw1XLuNouGCP-1)
+[Open the MediFlow design file](https://www.figma.com/design/kxhBuf1etaRcUejz6e64cm/MediFlow---Healthcare-SaaS?node-id=2-2&t=HeYIWCc02p31NxPB-1)
 
 ## Repository contents
 - `screenshots/` — Add exported PNG/JPG screenshots of the three key screens.
