@@ -1,0 +1,1 @@
+Export your Figma Dashboard, Patient Directory, and Patient Profile screens as PNG/JPG files and place them in this folder.
